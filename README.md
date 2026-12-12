@@ -25,11 +25,13 @@ Machine Learning and Systems Engineering.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
+
 ## Currently Working On
 
-- **Transaction Fraud Detection Engine** — In development
-- **Data Structures and Algorithms in C++**
-- **Machine Learning Foundations**
+- **[Transaction Fraud Detection Engine](https://github.com/pranshulrajyan/transaction-fraud-engine)** — In development
+- **[Data Structures and Algorithms in C++](https://github.com/pranshulrajyan/Learning-dsa)** — Algorithm implementations and problem-solving
+- **[Machine Learning Foundations](https://github.com/pranshulrajyan/Learning-AI-ML)** — Python, data analysis and machine learning
+
 
 ## Areas of Interest
 
