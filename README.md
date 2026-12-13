@@ -3,8 +3,7 @@
 
 **B.Tech Mathematics & Computing | NSUT Delhi '29**
 
-Interested in Software Engineering, Artificial Intelligence,
-Machine Learning and Systems Engineering.
+Interested in building software at the intersection of computing, mathematics and machine learning.
 
 ## About Me
 
@@ -37,3 +36,8 @@ Machine Learning and Systems Engineering.
 
 Software Engineering | Machine Learning | Systems Engineering |
 Applied Mathematics | Open Source
+
+
+***Learning. Building. Improving.***
+
+**Connect with Me:** [LinkedIn](https://www.linkedin.com/in/pranshul-rajyan)
