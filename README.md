@@ -50,7 +50,7 @@ Machine learning-based transaction analysis and fraud detection system.
 ## Currently Learning
 
 - **[Data Structures and Algorithms in C++](https://github.com/pranshulrajyan/Learning-dsa)** — Algorithm implementations and problem-solving.
-- **[AI/ML Foundations](https://github.com/pranshulrajyan/Learning-AI-ML)** — Python, data analysis and machine learning.
+- [**AI/ML Foundations**](https://github.com/pranshulrajyan/Learning-AI-ML) — Exploring machine learning algorithms, mathematical foundations, data preprocessing and predictive modelling through hands-on implementations.
 - Open-source development and contribution workflows.
 
 ## Areas of Interest
